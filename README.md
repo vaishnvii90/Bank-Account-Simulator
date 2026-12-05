@@ -50,8 +50,6 @@ python3 main.py
 
 All transaction records are stored in `transactions.csv`. The file maintains transaction details with timestamps for future reference and analysis.
 
-## Author
 
-Python Capstone Project — Bank Account Simulator
 
 
