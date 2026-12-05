@@ -1,0 +1,5 @@
+
+Date,Account Number,Account Type,Transaction,Amount,Balance
+2026-11-30 11:26:46,7654589,SavingsAccount,Deposit,4567.0,5567.0
+2026-11-30 11:27:00,7654589,SavingsAccount,Withdrawal,500.0,5067.0
+2026-11-30 11:27:19,7654589,SavingsAccount,Interest,253.35,5320.35
